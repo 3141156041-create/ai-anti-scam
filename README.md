@@ -2,6 +2,13 @@
 
 [en](README.md) · [zh](README.zh-CN.md) · [ja](README.ja.md) · [ko](README.ko.md) · [es](README.es.md) · [fr](README.fr.md) · [de](README.de.md) · [pt](README.pt.md) · [ru](README.ru.md) · [ar](README.ar.md)
 
+## 📥 下载直接使用 / Download & run
+
+- **免安装版**：到本仓库 **Releases** 下载 `ai-anti-scam-windows.exe`（Windows）/ `ai-anti-scam-macos` / `ai-anti-scam-linux`，双击即用，无需 Python。
+- **源码一键启动**（需 Python 3.10+）：Windows 双击 `start-windows.bat`，macOS 双击 `start-mac.command`，Linux 运行 `./start-linux.sh`。
+- 打包与发布说明见 [PACKAGING.md](PACKAGING.md)。
+
+
 Paste a suspicious message or call transcript. Get a risk score, the scam signals found, the likely scam type, and plain-language advice — built to help parents pause and verify before sending money, especially against AI face/voice-clone scams.
 
 ## Features
