@@ -1,13 +1,15 @@
 
-> 🖥️ **图形窗口版**：下载 Releases 的 `ai-anti-scam-windows.exe` 后**双击即打开窗口**，填好点按钮就能用，无需命令行；带参数运行仍是原命令行。源码双击 `start-windows.bat` / `start-mac.command` 也打开窗口。
+> 🖥️ **简约窗口版**：下载 Releases 的 `ai-anti-scam-windows.exe` 双击打开简约窗口——一键从剪贴板粘贴并检测（需你点击授权）、示例一键试、大白话模式（给爸妈）直白结论加风险等级；打开时自动检查软件更新（侧边栏也可手动查），10 大语言。带参数运行仍是原命令行，`--tk` 为旧窗口。
+
+![窗口](screenshots/window-main.png)
 🛡️ ai-anti-scam — AI 防骗助手
 
 [en](README.md) · [zh](README.zh-CN.md) · [ja](README.ja.md) · [ko](README.ko.md) · [es](README.es.md) · [fr](README.fr.md) · [de](README.de.md) · [pt](README.pt.md) · [ru](README.ru.md) · [ar](README.ar.md)
 
 ## 📥 下载直接使用 / Download & run
 
-- **免安装版**：到本仓库 **Releases** 下载 `ai-anti-scam-windows.exe`（Windows）/ `ai-anti-scam-macos` / `ai-anti-scam-linux`，双击即用，无需 Python。
-- **源码一键启动**（需 Python 3.10+）：Windows 双击 `start-windows.bat`，macOS 双击 `start-mac.command`，Linux 运行 `./start-linux.sh`。
+- **免安装版**：到本仓库 **Releases** 下载对应系统的包（`ai-anti-scam-windows.exe` / `ai-anti-scam-macos` / `ai-anti-scam-linux`），双击即用，无需 Python。
+- **源码一键启动**（需 Python 3.10+）：双击对应系统的启动脚本（`start-windows.bat` / `start-mac.command`），或运行 `./start-linux.sh`。
 - 打包与发布说明见 [PACKAGING.md](PACKAGING.md)。
 
 
@@ -20,7 +22,7 @@
 - 风险评分 0–100 与等级：低/中/高/极高，附命中原文证据
 - 疑似骗局类型 + 针对性建议（家人暗号、用已知号码回拨、验证码谁都不给……）
 - 10 种界面语言 `--lang` 切换；检测关键词覆盖 10 种语言，与界面语言无关
-- 零依赖、完全离线、文本不出本机；支持 JSON 输出与退出码，方便自动化
+- 零依赖；检测完全离线、文本不出本机（只有可选的软件更新检查联网：`ai-anti-scam update`）；支持 JSON 输出与退出码，方便自动化
 
 ## 用法
 
