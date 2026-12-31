@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-f861e5d2-5b696be2
 """CLI: ai-anti-scam [--lang zh] [--text ...|--file f] [--json] [--for-parents] [--demo]
        ai-anti-scam update [--download] [--json]   (online update check)"""
 from __future__ import annotations

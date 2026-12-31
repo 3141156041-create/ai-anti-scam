@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-f861e5d2-5b696be2
 """Multilingual rule patterns. Detection works regardless of UI language."""
 from __future__ import annotations
 import re

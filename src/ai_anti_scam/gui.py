@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-f861e5d2-5b696be2
 """ai-anti-scam · AI 防骗助手 图形界面：双击 exe 打开窗口；带参数运行时仍走命令行（见 pack_entry.py）。"""
 from __future__ import annotations
 

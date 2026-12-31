@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-f861e5d2-5b696be2
 """在线更新：查 GitHub Releases 最新版，有新版一键下载对应系统包。
 
 打开窗口时自动检查（离线/失败不影响使用）；下载到「下载」文件夹并

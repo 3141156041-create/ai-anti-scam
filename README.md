@@ -62,3 +62,10 @@ python3 -m unittest discover -s tests -v  # or: python3 -m pytest -q
 ```
 
 MIT License.
+
+## Copyright & License
+
+Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create). Licensed under the MIT License (see
+`LICENSE`); copyright notice and watermark (`MUSE-WM-f861e5d2-5b696be2`) must be retained.
+Name/icon are not licensed under MIT. See `NOTICE.md`; verify integrity
+with `python pack_entry.py --verify-integrity`.

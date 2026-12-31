@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-f861e5d2-5b696be2
 """Clean minimal desktop window: paste, check, plain-language verdict.
 
 Zero dependencies. Serves the single-file page on 127.0.0.1 and opens
