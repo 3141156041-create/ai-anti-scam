@@ -13,7 +13,7 @@ from pathlib import Path
 
 from .cli import main as _cli_main
 
-TITLE = 'ai-anti-scam · AI 防骗助手'
+TITLE = "AI防骗助手"
 SUBTITLE = '把可疑短信/通话内容粘贴进来，点开始识别。先别转账，先核实。'
 FIELDS = [{'key': 'text', 'label': '可疑内容', 'kind': 'text', 'height': 7}, {'key': 'parents', 'label': '给爸妈看的大白话版', 'kind': 'check', 'default': True}]
 ACTIONS = [('analyze', '🚨 开始识别', False), ('demo', '看示例', False)]  # (id, 按钮文字, 是否需确认)

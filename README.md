@@ -1,3 +1,4 @@
+# AI Anti-Scam Assistant
 
 > 🖥️ **Clean minimal window**: download `ai-anti-scam-windows.exe` from Releases and double-click — one click pastes from the clipboard (with your permission) and checks, examples to try in one click, a plain-language mode for parents with a blunt verdict and risk level. Checks for software updates on open (sidebar button too), 10 languages. With arguments it is still the original CLI; `--tk` opens the old window.
 

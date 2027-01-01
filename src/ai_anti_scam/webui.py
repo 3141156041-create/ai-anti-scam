@@ -26,7 +26,7 @@ from . import __version__, updates
 from .app_html import HTML, UI
 from .detector import analyze
 
-TITLE = "AI Anti-Scam"
+TITLE = "AI防骗助手"
 _LANGS = ("zh-CN", "en", "ja", "ko", "es", "fr", "de", "pt", "ru", "ar")
 _ICON_SVG = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">'

@@ -13,6 +13,27 @@ def normalize_lang(lang: str | None) -> str:
     lang = ALIASES.get(lang, lang)
     return lang if lang in LANGS else "en"
 
+
+#: App display name per language, in LANGS order (brand name shown in
+#: the window title / sidebar; switches with the UI language).
+APP_NAMES = (
+    'AI防骗助手',
+    'AI Anti-Scam Assistant',
+    'AI詐欺対策アシスタント',
+    'AI 사기 방지 도우미',
+    'Asistente antifraude IA',
+    'Assistant anti-arnaque IA',
+    'KI-Betrugsassistent',
+    'Assistente antigolpe IA',
+    'ИИ-помощник против мошенников',
+    'مساعد مكافحة الاحتيال',
+)
+
+
+def app_name(lang: str | None = None) -> str:
+    """Display name of the app in *lang* (unknown -> fallback language)."""
+    return APP_NAMES[LANGS.index(normalize_lang(lang))]
+
 # keys: title, score, level, levels, signals, no_signals, advice, scam_type,
 # parents_tip, disclaimer, signal_<cat>, advice_<key>, type_<key>
 STRINGS: dict[str, dict[str, str]] = {

@@ -21,7 +21,7 @@ _KEYS = [
     "signals_count", "offline_note",
 ]
 _ROWS = {
-    "zh-CN": ["AI 防骗助手", "粘贴可疑消息 · 一键判断风险 · 大白话告诉你怎么办",
+    "zh-CN": ["AI防骗助手", "粘贴可疑消息 · 一键判断风险 · 大白话告诉你怎么办",
               "检测", "防骗指南", "正在准备…", "已自动检测",
               "可疑消息 / 通话内容", "把对方说的话粘贴到这里，例如：妈，我出车祸了，马上转账…",
               "从剪贴板粘贴并检测", "立即检测", "清空", "示例一键试",
@@ -46,7 +46,7 @@ _ROWS = {
               "和家人约定一句只有家里人知道的暗号，视频/语音借钱先对暗号。",
               "拿不准就告诉家人或报警（中国：110 / 反诈专线 96110）。",
               "类诈骗信号", "离线也能用，检测在本机完成"],
-    "en": ["AI Anti-Scam", "Paste a suspicious message · one-click risk check · plain-language advice",
+    "en": ["AI Anti-Scam Assistant", "Paste a suspicious message · one-click risk check · plain-language advice",
            "Check", "Scam guide", "Preparing…", "Auto-detected",
            "Suspicious message / call transcript",
            "Paste what they said, e.g. Mom, I had an accident, wire money now…",
@@ -76,7 +76,7 @@ _ROWS = {
            "Agree a family safe-word only you know; ask it on video/voice money requests.",
            "Unsure? Tell family or call the police.",
            "scam signal types", "Works offline; checking happens on this computer"],
-    "ja": ["AI詐欺防止", "怪しいメッセージを貼る · ワンクリック判定 · わかりやすい助言",
+    "ja": ["AI詐欺対策アシスタント", "怪しいメッセージを貼る · ワンクリック判定 · わかりやすい助言",
            "判定", "詐欺ガイド", "準備中…", "自動検出済み",
            "怪しいメッセージ／通話内容",
            "相手の言葉を貼ってください 例：お母さん、事故に遭った、今すぐ送金して…",
@@ -103,7 +103,7 @@ _ROWS = {
            "家族だけの合言葉を決め、ビデオ／音声でお金の話なら合言葉を確認。",
            "不安なら家族に相談するか警察へ通報。",
            "種類の詐欺サイン", "オフラインでも使えます。判定はこのPCで実行"],
-    "ko": ["AI 사기 방지", "의심 메시지 붙여넣기 · 원클릭 위험 판단 · 쉬운 말 조언",
+    "ko": ["AI 사기 방지 도우미", "의심 메시지 붙여넣기 · 원클릭 위험 판단 · 쉬운 말 조언",
            "판단", "사기 가이드", "준비 중…", "자동 감지됨",
            "의심 메시지/통화 내용",
            "상대 말을 붙여넣으세요 예: 엄마, 사고 났어, 지금 송금해…",
@@ -129,7 +129,7 @@ _ROWS = {
            "가족만 아는 암호를 정하고 영상/음성 돈 요청 시 암호 확인하기.",
            "확실하지 않으면 가족에게 알리거나 경찰에 신고하기.",
            "가지 사기 신호", "오프라인에서도 사용 가능, 판단은 이 PC에서"],
-    "es": ["Antiestafas con IA", "Pega un mensaje sospechoso · riesgo en un clic · consejos claros",
+    "es": ["Asistente antifraude IA", "Pega un mensaje sospechoso · riesgo en un clic · consejos claros",
            "Revisar", "Guía antiestafas", "Preparando…", "Detectado",
            "Mensaje sospechoso / transcripción",
            "Pega lo que dijeron, ej. Mamá, tuve un accidente, transfiere ahora…",
@@ -157,7 +157,7 @@ _ROWS = {
            "Acuerda una palabra secreta familiar y pídela en video/voz cuando pidan dinero.",
            "¿Dudas? Cuéntalo a tu familia o llama a la policía.",
            "tipos de señales", "Funciona sin conexión; la revisión es en este equipo"],
-    "fr": ["Anti-arnaque IA", "Collez un message suspect · risque en un clic · conseils clairs",
+    "fr": ["Assistant anti-arnaque IA", "Collez un message suspect · risque en un clic · conseils clairs",
            "Vérifier", "Guide anti-arnaque", "Préparation…", "Détecté",
            "Message suspect / transcription d'appel",
            "Collez leurs mots, ex. Maman, j'ai eu un accident, vire l'argent maintenant…",
@@ -186,7 +186,7 @@ _ROWS = {
            "Convenez d'un mot secret familial ; demandez-le en vidéo/voix quand on parle d'argent.",
            "Un doute ? Parlez-en à la famille ou appelez la police.",
            "types de signaux", "Fonctionne hors ligne ; vérification sur cet ordinateur"],
-    "de": ["KI-Betrugsschutz", "Verdächtige Nachricht einfügen · Risiko per Klick · klare Ratschläge",
+    "de": ["KI-Betrugsassistent", "Verdächtige Nachricht einfügen · Risiko per Klick · klare Ratschläge",
            "Prüfen", "Betrugs-Guide", "Vorbereitung…", "Erkannt",
            "Verdächtige Nachricht / Anruftext",
            "Füge ein, was gesagt wurde, z. B. Mama, ich hatte einen Unfall, überweise jetzt…",
@@ -214,7 +214,7 @@ _ROWS = {
            "Vereinbart ein Familien-Geheimwort; fragt es bei Video-/Sprachnachrichten um Geld ab.",
            "Unsicher? Familie informieren oder Polizei rufen.",
            "Signaltypen", "Funktioniert offline; Prüfung auf diesem Rechner"],
-    "pt": ["Anti-golpe com IA", "Cole uma mensagem suspeita · risco em um clique · conselhos claros",
+    "pt": ["Assistente antigolpe IA", "Cole uma mensagem suspeita · risco em um clique · conselhos claros",
            "Verificar", "Guia anti-golpe", "Preparando…", "Detectado",
            "Mensagem suspeita / transcrição",
            "Cole o que disseram, ex. Mãe, sofri um acidente, transfira agora…",
@@ -242,7 +242,7 @@ _ROWS = {
            "Combine uma palavra secreta da família; peça em vídeo/voz quando falarem de dinheiro.",
            "Na dúvida? Conte à família ou ligue para a polícia.",
            "tipos de sinais", "Funciona offline; verificação neste computador"],
-    "ru": ["Антимошенник ИИ", "Вставьте подозрительное сообщение · риск в один клик · понятные советы",
+    "ru": ["ИИ-помощник против мошенников", "Вставьте подозрительное сообщение · риск в один клик · понятные советы",
            "Проверить", "Гид против мошенников", "Подготовка…", "Определено",
            "Подозрительное сообщение / запись звонка",
            "Вставьте их слова, напр. Мама, я попал в аварию, переведи деньги сейчас…",
@@ -271,7 +271,7 @@ _ROWS = {
            "Договоритесь о семейном секретном слове; спрашивайте его при видео/голосовых просьбах о деньгах.",
            "Сомневаетесь? Скажите семье или позвоните в полицию.",
            "типов сигналов", "Работает офлайн; проверка на этом компьютере"],
-    "ar": ["مساعد ضد الاحتيال", "الصق رسالة مشبوهة · فحص خطر بنقرة · نصيحة بلغة بسيطة",
+    "ar": ["مساعد مكافحة الاحتيال", "الصق رسالة مشبوهة · فحص خطر بنقرة · نصيحة بلغة بسيطة",
            "فحص", "دليل ضد الاحتيال", "جارٍ التحضير…", "تم الكشف",
            "رسالة مشبوهة / نص مكالمة",
            "الصق ما قالوه، مثال: أمي، تعرضت لحادث، حوّلي المال الآن…",
@@ -307,7 +307,7 @@ HTML = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Anti-Scam</title>
+<title>AI防骗助手</title>
 <link rel="icon" href="data:image/svg+xml,__ICON_URI__">
 <style>
 :root{--bg:#fff;--side:#f5f5f7;--text:#1d1d1f;--sub:#86868b;--line:#e8e8ed;
@@ -466,6 +466,7 @@ function renderSide(){
   const u = ui();
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = u.title;
   $("#btitle").textContent = u.title; $("#bsub").textContent = u.sub;
   $("#nav").innerHTML = [["check","◎"],["guide","☰"]]
     .map(([k,ic])=>`<button class="nav ${view===k?"on":""}" data-nav="${k}">
