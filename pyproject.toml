@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ai-anti-scam"
-version = "0.2.2"
+version = "0.2.3"
 description = "Rule-based detector for AI face/voice-clone and common scam scripts, in 10 languages. Help parents pause and verify."
 readme = "README.md"
 requires-python = ">=3.10"
